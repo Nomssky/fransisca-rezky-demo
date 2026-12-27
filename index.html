@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fransisca Rezky MUA, Facelift Makeup Semarang (Konsep Demo)</title>
+<meta name="description" content="Konsep website portofolio untuk Fransisca Rezky, makeup artist di Semarang dengan spesialisasi facelift makeup. Halaman demo oleh Kresna Studio, bukan situs resmi.">
+<meta name="theme-color" content="#F7F2EB">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fransisca Rezky MUA, Facelift Makeup Semarang (Konsep Demo)">
+<meta property="og:description" content="Portofolio makeup artist Semarang: facelift makeup untuk wisuda, pesta, pre-wedding, engagement, dan pengantin. Konsep demo oleh Kresna Studio.">
+<meta property="og:image" content="assets/hero.webp">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<style>
+@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-normal.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap;}
+@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-italic.woff2") format("woff2");font-weight:400 700;font-style:italic;font-display:swap;}
+@font-face{font-family:"Plus Jakarta Sans";src:url("assets/fonts/plus-jakarta-sans.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap;}
+
+:root{
+  --paper:#F7F2EB;--paper-deep:#EFE4DA;--card:#FFFDF9;
+  --ink:#241A1C;--body:#3E3133;--muted:#6F5C60;
+  --wine:#6E2233;--wine-deep:#2A1219;--espresso:#241A1C;--footer:#1A1012;
+  --rose:#D9A9A6;--gold:#C4A06A;
+  --on-dark:#EADFD9;--on-dark-muted:#C9B6B0;
+  --line:rgba(36,26,28,.16);--line-strong:rgba(36,26,28,.3);--line-dark:rgba(234,223,217,.17);
+  --serif:"Bodoni Moda","Didot","Iowan Old Style",Georgia,serif;
+  --sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --wrap:1240px;--gutter:clamp(20px,4vw,56px);--sect:clamp(72px,9vw,126px);
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
+html.lb-open{overflow:hidden;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:400;font-size:1rem;line-height:1.65;-webkit-font-smoothing:antialiased;}
+img{display:block;max-width:100%;height:auto;}
+h1,h2,h3,p,figure,ul,ol,dl,dd{margin:0;}
+ul,ol{padding:0;list-style:none;}
+a{color:inherit;}
+button{font:inherit;color:inherit;cursor:pointer;}
+em{font-style:italic;}
+:focus-visible{outline:2px solid var(--wine);outline-offset:3px;border-radius:3px;}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter);}
+.skip{position:absolute;left:12px;top:-120px;z-index:100;background:var(--wine-deep);color:var(--paper);padding:12px 18px;text-decoration:none;font-weight:600;border-radius:6px;}
+.skip:focus{top:12px;}
+section[id],main[id]{scroll-margin-top:86px;}
+
+/* demo bar */
+.demo-bar{background:var(--wine-deep);color:var(--on-dark);font-size:.79rem;line-height:1.5;padding:10px 16px;text-align:center;}
+.demo-bar strong{display:inline-block;font-size:.62rem;font-weight:700;letter-spacing:.16em;border:1px solid var(--rose);color:var(--paper);border-radius:999px;padding:1px 9px;margin-right:6px;vertical-align:1.5px;}
+
+/* header */
+.site-head{position:sticky;top:0;z-index:40;background:rgba(247,242,235,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.site-head__in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px;}
+.brand{display:inline-flex;align-items:center;gap:11px;min-height:48px;text-decoration:none;color:var(--ink);}
+.brand__mark{display:grid;place-items:center;width:40px;height:40px;flex:none;background:var(--wine-deep);color:var(--paper);font-family:var(--serif);font-style:italic;font-size:1.15rem;line-height:1;border-radius:4px;padding-bottom:3px;}
+.brand__txt{display:grid;gap:2px;}
+.brand__name{font-family:var(--serif);font-size:1.5rem;line-height:1;letter-spacing:-.01em;white-space:nowrap;}
+.brand__sub{font-size:.6rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);white-space:nowrap;}
+.nav{display:flex;align-items:center;gap:clamp(14px,2vw,30px);}
+.nav a{display:inline-flex;align-items:center;min-height:44px;font-size:.88rem;font-weight:500;text-decoration:none;color:var(--ink);background-image:linear-gradient(currentColor,currentColor);background-repeat:no-repeat;background-position:0 72%;background-size:0% 1px;transition:background-size .3s cubic-bezier(.2,.7,.2,1),color .2s;}
+.nav a:hover,.nav a:focus-visible{background-size:100% 1px;color:var(--wine);}
+.nav .nav__cta{background-color:var(--wine);background-image:none;color:var(--paper);padding:0 22px;border-radius:999px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;transition:background-color .2s,transform .18s;}
+.nav .nav__cta:hover,.nav .nav__cta:focus-visible{background-color:var(--wine-deep);color:var(--paper);transform:translateY(-2px);}
+.menu-btn{display:none;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border:1px solid var(--ink);border-radius:999px;background:none;color:var(--ink);font-weight:600;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;}
+.menu-btn:hover{background:var(--ink);color:var(--paper);}
+
+/* shared type */
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--wine);margin-bottom:20px;}
+.eyebrow::before{content:"";width:26px;height:1px;background:currentColor;flex:none;}
+.eyebrow--light{color:var(--rose);}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border:1px solid var(--ink);border-radius:999px;background:transparent;color:var(--ink);font-family:var(--sans);font-weight:600;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;text-align:center;transition:transform .18s cubic-bezier(.2,.7,.2,1),background-color .2s,color .2s,border-color .2s,box-shadow .18s;}
+.btn--wine{background:var(--wine);border-color:var(--wine);color:var(--paper);}
+.btn--wine:hover{background:var(--wine-deep);border-color:var(--wine-deep);transform:translateY(-2px);box-shadow:0 6px 0 rgba(42,18,25,.14);}
+.btn--line:hover{background:var(--ink);color:var(--paper);transform:translateY(-2px);}
+.btn:active{transform:translateY(0);box-shadow:none;}
+.sec-head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:20px 56px;align-items:end;margin-bottom:clamp(30px,4vw,50px);}
+.sec-head h2,.sect-title{font-family:var(--serif);font-weight:400;font-size:clamp(2.5rem,4.7vw,4.3rem);line-height:.98;letter-spacing:-.015em;color:var(--ink);text-wrap:balance;}
+.sec-head h2 em,.sect-title em{color:var(--wine);}
+.sec-head__note{max-width:42ch;color:var(--muted);font-size:.9rem;line-height:1.7;padding-top:14px;border-top:1px solid var(--line);}
+.sec-head__note a,.inline-link{color:var(--ink);text-decoration:underline;text-decoration-color:var(--wine);text-underline-offset:3px;text-decoration-thickness:1.5px;}
+.sec-head__note a:hover,.inline-link:hover{color:var(--wine);}
+@keyframes rise{from{opacity:0;transform:translateY(18px);}to{opacity:1;transform:none;}}
+
+/* hero */
+.hero{padding-block:clamp(26px,4vw,56px) clamp(58px,7.5vw,104px);overflow:clip;}
+.hero__grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:clamp(36px,5.5vw,84px);align-items:center;}
+.hero__copy{animation:rise .8s cubic-bezier(.2,.7,.2,1) both;}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(3rem,6vw,5.7rem);line-height:.93;letter-spacing:-.022em;color:var(--ink);text-wrap:balance;}
+.hero h1 em{color:var(--wine);}
+.hero__lead{margin-top:26px;max-width:47ch;color:var(--body);font-size:clamp(1rem,1.1vw,1.06rem);line-height:1.75;}
+.hero__actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;}
+.hero__facts{display:flex;flex-wrap:wrap;gap:14px 34px;margin-top:42px;padding-top:22px;border-top:1px solid var(--line);}
+.hero__facts li{display:grid;gap:3px;}
+.hero__facts strong{font-size:.62rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);}
+.hero__facts span{font-family:var(--serif);font-size:1.12rem;line-height:1.25;color:var(--ink);}
+.hero__media{position:relative;justify-self:end;width:100%;max-width:500px;animation:rise .9s .08s cubic-bezier(.2,.7,.2,1) both;}
+.hero__media::before{content:"";position:absolute;top:-16px;right:-16px;width:72%;height:62%;border-top:1px solid var(--wine);border-right:1px solid var(--wine);pointer-events:none;}
+.hero__frame{margin:0;aspect-ratio:4/5;overflow:hidden;background:#DCCFC8;border-radius:4px;box-shadow:0 34px 60px -38px rgba(42,18,25,.5);}
+.hero__frame img{width:100%;height:100%;object-fit:cover;object-position:50% 32%;transition:transform 1s cubic-bezier(.2,.7,.2,1);}
+.hero__media:hover .hero__frame img{transform:scale(1.028);}
+.hero__side{position:absolute;right:-38px;top:34%;writing-mode:vertical-rl;font-size:.62rem;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);}
+.avail{position:absolute;left:-18px;bottom:-6px;width:min(236px,68%);background:var(--wine-deep);color:var(--on-dark);padding:20px 20px 18px;border-top:3px solid var(--gold);border-radius:3px;box-shadow:0 22px 40px -20px rgba(20,8,12,.55);}
+.avail__label{display:block;font-size:.6rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);}
+.avail strong{display:block;margin-top:4px;font-family:var(--serif);font-weight:400;font-size:1.6rem;line-height:1.05;color:var(--paper);}
+.avail p{margin-top:8px;font-size:.78rem;line-height:1.55;color:var(--on-dark-muted);}
+
+/* ticker */
+.ticker{background:var(--wine);color:var(--paper);overflow:hidden;padding-block:14px;}
+.ticker__track{display:flex;width:max-content;animation:marquee 40s linear infinite;}
+.ticker:hover .ticker__track{animation-play-state:paused;}
+.ticker__list{display:flex;align-items:center;font-family:var(--serif);font-style:italic;font-size:clamp(1.15rem,1.6vw,1.42rem);line-height:1.25;white-space:nowrap;}
+.ticker__list li{display:inline-flex;align-items:center;}
+.ticker__list li::after{content:"";width:6px;height:6px;background:var(--gold);transform:rotate(45deg);margin-inline:20px;flex:none;}
+@keyframes marquee{to{transform:translateX(-50%);}}
+
+/* portofolio */
+.portofolio{padding-block:var(--sect);background:var(--paper);}
+.masonry{columns:3;column-gap:clamp(14px,1.8vw,24px);}
+.work{display:block;width:100%;break-inside:avoid;-webkit-column-break-inside:avoid;margin:0 0 clamp(20px,2.6vw,34px);padding:0;border:0;background:none;text-align:left;color:var(--ink);cursor:zoom-in;}
+.work__img{position:relative;display:block;overflow:hidden;background:#E1D5CD;border-radius:4px;}
+.work__img img{width:100%;height:auto;transition:transform .9s cubic-bezier(.2,.7,.2,1);}
+.work:hover .work__img img,.work:focus-visible .work__img img{transform:scale(1.035);}
+.work__tag{position:absolute;left:12px;top:12px;background:rgba(247,242,235,.94);color:var(--wine-deep);padding:5px 11px;border-radius:999px;font-size:.6rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;}
+.work__img::after{content:"Perbesar";position:absolute;right:12px;bottom:12px;padding:5px 11px;border-radius:999px;background:rgba(26,16,18,.84);color:var(--paper);font-size:.6rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:0;transform:translateY(6px);transition:opacity .25s,transform .25s;}
+.work:hover .work__img::after,.work:focus-visible .work__img::after{opacity:1;transform:none;}
+.work__cap{display:flex;gap:11px;align-items:baseline;padding-top:11px;}
+.work__no{flex:none;font-family:var(--serif);font-style:italic;font-size:1rem;line-height:1.4;color:var(--wine);font-variant-numeric:tabular-nums;}
+.work__text{display:block;font-size:.84rem;line-height:1.55;color:var(--muted);}
+.work__text strong{display:block;font-weight:600;font-size:.92rem;line-height:1.4;color:var(--ink);margin-bottom:2px;}
+.portofolio__foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px;margin-top:14px;padding-top:22px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted);}
+.portofolio__foot a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--wine);text-underline-offset:4px;text-decoration-thickness:1.5px;}
+.portofolio__foot a:hover{color:var(--wine);}
+
+/* facelift */
+.facelift{background:var(--wine-deep);color:var(--on-dark);padding-block:var(--sect);}
+.facelift :focus-visible,.kontak :focus-visible,.site-foot :focus-visible{outline-color:var(--rose);}
+.facelift__grid{display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);gap:clamp(38px,5.6vw,86px);align-items:center;}
+.facelift__media{position:relative;padding:0 0 16px 0;}
+.facelift__media::before{content:"";position:absolute;left:-16px;bottom:0;width:66%;height:58%;border-bottom:1px solid rgba(217,169,166,.65);border-left:1px solid rgba(217,169,166,.65);pointer-events:none;}
+.feature{position:relative;display:block;width:100%;padding:0;border:0;background:#1C0B10;border-radius:4px;overflow:hidden;cursor:zoom-in;color:var(--paper);text-align:left;}
+.feature img{width:100%;height:auto;transition:transform .9s cubic-bezier(.2,.7,.2,1);}
+.feature:hover img,.feature:focus-visible img{transform:scale(1.03);}
+.feature__tag{position:absolute;left:14px;top:14px;background:rgba(247,242,235,.94);color:var(--wine-deep);padding:6px 12px;border-radius:999px;font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;}
+.facelift__cap{margin-top:14px;font-size:.8rem;line-height:1.6;color:var(--on-dark-muted);}
+.facelift h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.5rem,4.5vw,4.1rem);line-height:1;letter-spacing:-.015em;color:var(--paper);text-wrap:balance;}
+.facelift h2 em{color:var(--rose);}
+.facelift__lead{margin-top:22px;font-size:clamp(1rem,1.1vw,1.06rem);line-height:1.75;color:var(--on-dark);max-width:48ch;}
+.facelift__copy > p + p{margin-top:14px;color:var(--on-dark-muted);font-size:.95rem;max-width:50ch;}
+.treatment{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px;}
+.treatment div{border:1px solid var(--line-dark);background:rgba(255,255,255,.035);padding:18px 18px 17px;border-radius:4px;}
+.treatment h3{font-family:var(--serif);font-weight:400;font-size:1.34rem;line-height:1.15;color:var(--paper);}
+.treatment p{margin-top:7px;font-size:.83rem;line-height:1.62;color:var(--on-dark-muted);}
+.fineprint{margin-top:22px;padding-top:16px;border-top:1px solid var(--line-dark);font-size:.79rem;line-height:1.65;color:var(--on-dark-muted);max-width:56ch;}
+
+/* layanan */
+.layanan{background:var(--paper-deep);padding-block:var(--sect);}
+.layanan__grid{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(34px,5.4vw,84px);align-items:start;}
+.layanan__intro{position:sticky;top:104px;}
+.layanan__lead{margin-top:20px;max-width:42ch;color:var(--body);font-size:.97rem;line-height:1.72;}
+.hairdo{margin-top:28px;max-width:400px;background:var(--paper);border-left:3px solid var(--wine);border-radius:0 4px 4px 0;padding:20px 22px;}
+.hairdo h3{font-family:var(--serif);font-weight:400;font-size:1.38rem;line-height:1.15;color:var(--ink);}
+.hairdo p{margin-top:7px;font-size:.86rem;line-height:1.65;color:var(--muted);}
+.hairdo a{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;font-weight:600;font-size:.88rem;color:var(--wine);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px;}
+.hairdo a:hover{color:var(--ink);}
+.moments{border-top:1px solid var(--line-strong);}
+.moments li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:4px 16px;padding:20px 0 21px;border-bottom:1px solid var(--line);}
+.moments .no{font-family:var(--serif);font-style:italic;font-size:1.12rem;line-height:1.3;color:var(--wine);padding-top:5px;font-variant-numeric:tabular-nums;}
+.moments h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.55rem,2.2vw,1.95rem);line-height:1.1;color:var(--ink);}
+.moments p{margin-top:6px;font-size:.9rem;line-height:1.66;color:var(--body);max-width:54ch;}
+.pricenote{margin-top:24px;background:var(--paper);border-radius:4px;padding:19px 22px;font-size:.85rem;line-height:1.7;color:var(--body);}
+.pricenote strong{font-weight:600;color:var(--ink);}
+.pricelinks{display:flex;flex-wrap:wrap;gap:2px 26px;margin-top:6px;}
+.pricelinks a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-weight:600;font-size:.87rem;text-decoration:underline;text-decoration-color:var(--wine);text-underline-offset:4px;text-decoration-thickness:1.5px;overflow-wrap:anywhere;}
+.pricelinks a:hover{color:var(--wine);}
+.pricenote__fine{margin-top:4px;padding-top:10px;border-top:1px solid var(--line);font-size:.79rem;line-height:1.65;color:var(--muted);}
+
+/* kontak */
+.kontak{background:var(--espresso);color:var(--on-dark);padding-block:var(--sect);}
+.kontak__grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(34px,5.6vw,84px);align-items:start;}
+.kontak h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.5rem,4.5vw,4.1rem);line-height:1;letter-spacing:-.015em;color:var(--paper);text-wrap:balance;}
+.kontak h2 em{color:var(--rose);}
+.kontak__lead{margin-top:20px;max-width:45ch;color:var(--on-dark-muted);font-size:.96rem;line-height:1.74;}
+.contact-list{margin-top:30px;border-top:1px solid var(--line-dark);}
+.contact-list div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:6px 16px;padding:11px 0;border-bottom:1px solid var(--line-dark);}
+.contact-list dt{font-size:.62rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--on-dark-muted);padding-top:5px;}
+.contact-list dd{font-size:.92rem;line-height:1.6;color:var(--on-dark);overflow-wrap:anywhere;}
+.contact-list dd small{display:block;font-size:.78rem;color:var(--on-dark-muted);margin-top:1px;}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;color:var(--paper);font-weight:500;text-decoration:underline;text-decoration-color:var(--rose);text-underline-offset:4px;text-decoration-thickness:1px;}
+.contact-list a:hover{color:var(--rose);}
+.form{background:var(--paper);color:var(--ink);border-radius:6px;padding:clamp(22px,3vw,38px);box-shadow:0 34px 60px -34px rgba(0,0,0,.65);border-top:4px solid var(--wine);}
+.form :focus-visible{outline-color:var(--wine);}
+.form__eyebrow{display:block;font-size:.62rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--wine);margin-bottom:10px;}
+.form h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.75rem,2.4vw,2.15rem);line-height:1.05;color:var(--ink);}
+.form__sub{margin-top:9px;margin-bottom:22px;font-size:.88rem;line-height:1.65;color:var(--muted);}
+.field{margin-bottom:14px;}
+.field label{display:block;font-size:.62rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#5C4A4D;margin-bottom:6px;}
+.field input,.field select,.field textarea{display:block;width:100%;min-width:0;max-width:100%;min-height:48px;padding:11px 14px;font:inherit;font-size:.94rem;color:var(--ink);background:var(--card);border:1px solid var(--line-strong);border-radius:4px;transition:border-color .18s,box-shadow .18s;}
+.field textarea{min-height:92px;resize:vertical;}
+.field input::placeholder,.field textarea::placeholder{color:#7A696C;opacity:1;}
+.field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:2px solid var(--wine);outline-offset:1px;border-color:var(--wine);}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.form__actions{display:grid;grid-template-columns:1.15fr .85fr;gap:10px;margin-top:6px;}
+.form__actions .btn{width:100%;padding:0 14px;}
+.form .btn--wine:hover{background:var(--wine-deep);border-color:var(--wine-deep);box-shadow:none;}
+.form__help{margin-top:12px;font-size:.77rem;line-height:1.62;color:var(--muted);}
+.status{margin-top:16px;padding:14px 16px;background:#F3E7DC;border-left:3px solid var(--wine);border-radius:4px;font-size:.86rem;line-height:1.62;color:var(--ink);}
+.status[hidden]{display:none;}
+.status p{overflow-wrap:anywhere;}
+.status__actions{display:flex;flex-wrap:wrap;gap:2px 22px;margin-top:4px;}
+.linkbtn{display:inline-flex;align-items:center;min-height:44px;background:none;border:0;padding:0;font:inherit;font-weight:600;font-size:.82rem;text-decoration:underline;text-underline-offset:3px;color:var(--wine);}
+.linkbtn:hover{color:var(--ink);}
+
+/* footer */
+.site-foot{background:var(--footer);color:var(--on-dark-muted);padding:46px 0 32px;}
+.foot__top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 32px;padding-bottom:24px;border-bottom:1px solid var(--line-dark);}
+.foot-brand{display:inline-flex;align-items:center;gap:11px;min-height:48px;text-decoration:none;color:var(--paper);}
+.foot-brand .brand__mark{width:36px;height:36px;font-size:1rem;background:#33242A;color:var(--paper);}
+.foot-brand strong{font-family:var(--serif);font-weight:400;font-size:1.5rem;line-height:1;color:var(--paper);}
+.foot-brand em{font-family:var(--serif);font-size:1.02rem;line-height:1;color:var(--on-dark-muted);}
+.foot-nav{display:flex;flex-wrap:wrap;gap:2px 24px;}
+.foot-nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--on-dark);text-decoration:none;font-size:.85rem;}
+.foot-nav a:hover{color:var(--rose);}
+.foot__disclaimer{margin-top:24px;font-family:var(--serif);font-size:clamp(1.35rem,2.1vw,1.75rem);line-height:1.3;color:var(--paper);}
+.foot__legal{margin-top:12px;display:grid;gap:8px;max-width:92ch;font-size:.79rem;line-height:1.72;}
+.foot__copy{margin-top:20px;font-size:.72rem;letter-spacing:.06em;color:#A29194;}
+
+/* mobile menu */
+.mobile-menu{position:fixed;inset:0;width:100%;max-width:none;height:100%;max-height:none;margin:0;border:0;padding:20px var(--gutter) 28px;background:var(--paper);color:var(--ink);overflow-y:auto;}
+.mobile-menu[open]{display:flex;flex-direction:column;}
+.mobile-menu::backdrop{background:rgba(20,10,14,.55);}
+.mm-top{display:flex;justify-content:space-between;align-items:center;gap:16px;}
+.mm-brand{display:inline-flex;align-items:center;gap:10px;font-family:var(--serif);font-size:1.45rem;line-height:1;}
+.mm-brand .brand__mark{width:36px;height:36px;font-size:1rem;}
+.mm-close{min-height:44px;padding:0 20px;border:1px solid var(--ink);background:none;color:var(--ink);font-family:var(--sans);font-weight:600;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;}
+.mm-close:hover{background:var(--ink);color:var(--paper);}
+.mm-nav{margin-top:8vh;display:flex;flex-direction:column;}
+.mm-nav a{display:flex;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:clamp(2.1rem,9vw,3.1rem);line-height:1.1;text-decoration:none;color:var(--ink);}
+.mm-nav a span{font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.12em;color:var(--wine);}
+.mm-nav a:hover{color:var(--wine);}
+.mm-foot{margin-top:auto;padding-top:28px;color:var(--muted);font-size:.88rem;line-height:1.7;}
+.mm-foot a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere;}
+.mm-foot a:hover{color:var(--wine);}
+
+/* lightbox */
+.lightbox{width:min(1040px,94vw);max-width:min(1040px,94vw);max-height:96vh;margin:auto;padding:0;border:0;background:transparent;color:var(--paper);overflow:visible;}
+.lightbox::backdrop{background:rgba(16,8,11,.93);}
+.lightbox :focus-visible{outline-color:var(--rose);}
+.lb__inner{display:flex;flex-direction:column;gap:12px;padding:6px 0;}
+.lb__bar{display:flex;justify-content:space-between;align-items:center;gap:12px;}
+.lb__title{font-size:.66rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);}
+.lb__close{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid rgba(247,242,235,.5);background:transparent;color:var(--paper);font-weight:600;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;}
+.lb__close:hover{background:var(--rose);border-color:var(--rose);color:var(--wine-deep);}
+.lb__figure{display:flex;flex-direction:column;align-items:center;gap:12px;}
+#lb-img{width:auto;max-width:100%;max-height:min(66vh,660px);height:auto;border-radius:4px;background:#12090C;object-fit:contain;box-shadow:0 30px 60px rgba(0,0,0,.5);}
+#lb-img:not([src]){display:none;}
+.lb__cap{font-size:.9rem;line-height:1.6;color:var(--on-dark);text-align:center;max-width:62ch;}
+.lb__nav{display:flex;align-items:center;justify-content:center;gap:16px;}
+.lb__btn{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid rgba(247,242,235,.45);background:transparent;color:var(--paper);font-weight:600;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;}
+.lb__btn:hover{background:var(--rose);border-color:var(--rose);color:var(--wine-deep);}
+.lb__count{font-size:.78rem;letter-spacing:.1em;color:var(--on-dark-muted);font-variant-numeric:tabular-nums;}
+
+@media (max-width:1080px){
+  .nav{display:none;}
+  .menu-btn{display:inline-flex;}
+  .hero__grid{grid-template-columns:1fr;gap:46px;}
+  .hero__media{justify-self:start;max-width:500px;margin-left:8px;}
+  .hero__side{display:none;}
+  .facelift__grid{grid-template-columns:1fr;gap:42px;}
+  .facelift__media{max-width:600px;}
+  .layanan__grid{grid-template-columns:1fr;gap:38px;}
+  .layanan__intro{position:static;}
+  .kontak__grid{grid-template-columns:1fr;gap:40px;}
+  .form{max-width:680px;}
+  .sec-head{grid-template-columns:1fr;align-items:start;gap:18px;}
+  .sec-head__note{max-width:56ch;}
+}
+@media (max-width:980px){
+  .masonry{columns:2;}
+}
+@media (max-width:760px){
+  .brand__sub{display:none;}
+  .hero{padding-top:22px;}
+  .hero h1{font-size:clamp(2.7rem,11vw,4rem);}
+  .hero__media{max-width:min(100%,460px);margin-left:0;}
+  .hero__media::before{top:-12px;right:-12px;}
+  .avail{left:-8px;bottom:-8px;}
+  .treatment{grid-template-columns:1fr;}
+  .moments li{grid-template-columns:40px minmax(0,1fr);gap:2px 12px;}
+  .field-row{grid-template-columns:1fr;gap:0;}
+  .contact-list div{grid-template-columns:1fr;gap:0;padding:11px 0;}
+  .contact-list dt{padding-top:0;}
+  .foot-brand em{display:none;}
+}
+@media (max-width:560px){
+  .demo-bar{text-align:left;font-size:.74rem;padding:10px 14px;}
+  .hero__actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .hero__actions .btn{padding:0 12px;width:100%;}
+  .hero__facts{gap:12px 26px;}
+  .avail{padding:15px 16px 14px;width:min(216px,72%);}
+  .avail strong{font-size:1.4rem;}
+  .avail p{font-size:.74rem;}
+  .work{margin-bottom:20px;}
+  .work__tag{left:9px;top:9px;padding:4px 8px;font-size:.54rem;letter-spacing:.1em;}
+  .work__img::after{display:none;}
+  .work__cap{gap:7px;padding-top:8px;}
+  .work__no{font-size:.88rem;}
+  .work__text{font-size:.74rem;line-height:1.45;}
+  .work__text strong{font-size:.8rem;}
+  .work__desc{display:none;}
+  .facelift__media::before{left:-10px;}
+  .form__actions{grid-template-columns:1fr;}
+  .lb__btn{padding:0 14px;}
+  .lb__nav{gap:10px;}
+  .site-foot{padding-top:38px;}
+}
+@media (max-width:420px){
+  .hero__actions .btn{font-size:.72rem;letter-spacing:.05em;padding:0 8px;}
+}
+@media (max-width:350px){
+  .hero__actions{grid-template-columns:1fr;}
+}
+@media (max-width:380px){
+  .brand__mark{display:none;}
+  .brand__name{font-size:1.42rem;}
+  .menu-btn{padding:0 13px;}
+  .hero h1{font-size:2.42rem;}
+  .demo-bar strong{margin-right:3px;}
+  .masonry{column-gap:12px;}
+  .work__tag{display:none;}
+  .lb__btn{padding:0 12px;font-size:.66rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;}
+  .ticker__track,.hero__copy,.hero__media{animation:none !important;}
+  .ticker__track{width:auto;flex-wrap:wrap;justify-content:center;}
+  .ticker__list{flex-wrap:wrap;justify-content:center;white-space:normal;row-gap:2px;}
+  .ticker__list[aria-hidden="true"]{display:none;}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Langsung ke konten</a>
+<div class="demo-bar" role="note"><strong>DEMO</strong> Konsep dari Kresna Studio, bukan situs resmi Fransisca Rezky MUA.</div>
+
+<header class="site-head">
+  <div class="wrap site-head__in">
+    <a class="brand" href="#main" aria-label="Fransisca Rezky MUA, kembali ke atas">
+      <span class="brand__mark" aria-hidden="true">FR</span>
+      <span class="brand__txt"><span class="brand__name">Fransisca Rezky</span><span class="brand__sub">Makeup Artist · Semarang</span></span>
+    </a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#portofolio">Portofolio</a>
+      <a href="#facelift">Facelift</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#kontak">Kontak</a>
+      <a class="nav__cta" href="#kontak">Tanya jadwal</a>
+    </nav>
+    <button class="menu-btn" id="menu-open" type="button" aria-haspopup="dialog" aria-controls="mobile-menu" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="beranda" aria-labelledby="hero-title">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow">Makeup Artist · Semarang</p>
+        <h1 id="hero-title">Wajah lebih terangkat, <em>karakter tetap milikmu.</em></h1>
+        <p class="hero__lead">Fransisca Rezky adalah makeup artist asal Semarang dengan spesialisasi facelift makeup. Riasan dibentuk mengikuti wajah dan acara, dari wisuda dan pesta sampai pre-wedding serta hari pernikahan.</p>
+        <div class="hero__actions">
+          <a class="btn btn--wine" href="#portofolio">Lihat portofolio</a>
+          <a class="btn btn--line" href="#kontak">Tanya jadwal</a>
+        </div>
+        <ul class="hero__facts">
+          <li><strong>Berbasis di</strong><span>Semarang</span></li>
+          <li><strong>Jadwal</strong><span>Available Desember 2026</span></li>
+          <li><strong>Instagram</strong><span>@fransiscarezky_mua</span></li>
+        </ul>
+      </div>
+      <div class="hero__media">
+        <figure class="hero__frame">
+          <img src="assets/hero.webp" width="900" height="1200" alt="Klien dengan riasan lembut dan rambut ditata, mengenakan gaun tulle merah muda di dekat jendela" fetchpriority="high" decoding="async">
+        </figure>
+        <p class="hero__side" aria-hidden="true">Portofolio · Fransisca Rezky · Semarang</p>
+        <aside class="avail" aria-label="Ketersediaan jadwal">
+          <span class="avail__label">Available</span>
+          <strong>Desember 2026</strong>
+          <p>Terima jadwal makeup untuk wisuda, pesta, dan pernikahan. Hubungi untuk ketersediaan tanggal.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" role="region" aria-label="Layanan dan momen">
+    <div class="ticker__track">
+      <ul class="ticker__list">
+        <li>Facelift makeup</li>
+        <li>Wisuda</li>
+        <li>Pesta</li>
+        <li>Prewedding</li>
+        <li>Engagement</li>
+        <li>Pengantin</li>
+        <li>Mom &amp; sis</li>
+        <li>Hairdo</li>
+      </ul>
+      <ul class="ticker__list" aria-hidden="true">
+        <li>Facelift makeup</li>
+        <li>Wisuda</li>
+        <li>Pesta</li>
+        <li>Prewedding</li>
+        <li>Engagement</li>
+        <li>Pengantin</li>
+        <li>Mom &amp; sis</li>
+        <li>Hairdo</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="portofolio" id="portofolio" aria-labelledby="portofolio-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">01 · Portofolio</p>
+          <h2 id="portofolio-title">Dari kursi rias, <em>ke hari yang dinanti.</em></h2>
+        </div>
+        <p class="sec-head__note">Semua foto di halaman ini berasal dari arsip Instagram publik <a href="https://www.instagram.com/fransiscarezky_mua/" target="_blank" rel="noopener">@fransiscarezky_mua</a>. Klik foto untuk melihatnya lebih besar.</p>
+      </div>
+
+      <div class="masonry" id="masonry">
+        <button class="work" type="button" data-full="assets/pengantin-gold.webp" data-caption="Pengantin dengan kebaya emas dan sanggul berhias. Riasan hangat untuk acara pernikahan." aria-label="Perbesar foto: pengantin dengan kebaya emas dan sanggul berhias">
+          <span class="work__img">
+            <img src="assets/pengantin-gold.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Pengantin perempuan dengan kebaya emas, sanggul berhias, dan bunga putih di belakang telinga">
+            <span class="work__tag" aria-hidden="true">Pengantin</span>
+          </span>
+          <span class="work__cap"><span class="work__no" aria-hidden="true">01</span><span class="work__text"><strong>Kebaya emas</strong><span class="work__desc">Sanggul berhias dan riasan hangat untuk hari pernikahan.</span></span></span>
+        </button>
+
+        <button class="work" type="button" data-full="assets/soft-glam.webp" data-caption="Riasan lembut dengan kulit segar dan rambut setengah tertata, dipadukan kebaya putih berenda." aria-label="Perbesar foto: riasan lembut dengan kebaya putih berenda">
+          <span class="work__img">
+            <img src="assets/soft-glam.webp" width="900" height="951" loading="lazy" decoding="async" alt="Klien dengan riasan lembut dan rambut setengah tertata, mengenakan kebaya putih berenda">
+            <span class="work__tag" aria-hidden="true">Soft glam</span>
+          </span>
+          <span class="work__cap"><span class="work__no" aria-hidden="true">02</span><span class="work__text"><strong>Putih berenda</strong><span class="work__desc">Kulit segar, mata lembut, dan rambut setengah ke atas.</span></span></span>
+        </button>
+
+        <button class="work" type="button" data-full="assets/batik.webp" data-caption="Riasan bersih untuk busana batik cokelat, dengan alis dan bibir lembut." aria-label="Perbesar foto: riasan bersih dengan atasan batik cokelat">
+          <span class="work__img">
+            <img src="assets/batik.webp" width="900" height="900" loading="lazy" decoding="async" alt="Klien mengenakan atasan batik cokelat dengan riasan bersih dan bibir merah muda lembut">
+            <span class="work__tag" aria-hidden="true">Batik</span>
+          </span>
+          <span class="work__cap"><span class="work__no" aria-hidden="true">03</span><span class="work__text"><strong>Batik cokelat</strong><span class="work__desc">Alis rapi dan bibir lembut untuk busana bernuansa bumi.</span></span></span>
+        </button>
+
+        <button class="work" type="button" data-full="assets/pengantin-adat.webp" data-caption="Pengantin dengan busana adat merah dan hiasan kepala keemasan, riasan tegas untuk acara adat." aria-label="Perbesar foto: pengantin busana adat merah dengan hiasan kepala">
+          <span class="work__img">
+            <img src="assets/pengantin-adat.webp" width="640" height="1136" loading="lazy" decoding="async" alt="Pengantin perempuan mengenakan busana adat merah dan hiasan kepala keemasan dengan riasan tegas">
+            <span class="work__tag" aria-hidden="true">Pengantin adat</span>
+          </span>
+          <span class="work__cap"><span class="work__no" aria-hidden="true">04</span><span class="work__text"><strong>Busana adat</strong><span class="work__desc">Riasan tegas dan hiasan kepala untuk upacara adat.</span></span></span>
+        </button>
+
+        <button class="work" type="button" data-full="assets/kebaya-tan.webp" data-caption="Kebaya tan berpayet dengan riasan matang yang hangat." aria-label="Perbesar foto: kebaya tan berpayet dengan riasan matang">
+          <span class="work__img">
+            <img src="assets/kebaya-tan.webp" width="900" height="900" loading="lazy" decoding="async" alt="Klien dewasa mengenakan kebaya tan berpayet dengan riasan hangat dan rambut tertata rapi">
+            <span class="work__tag" aria-hidden="true">Kebaya</span>
+          </span>
+          <span class="work__cap"><span class="work__no" aria-hidden="true">05</span><span class="work__text"><strong>Kebaya tan</strong><span class="work__desc">Riasan matang dengan warna hangat dan rambut tertata rapi.</span></span></span>
+        </button>
+
+        <button class="work" type="button" data-full="assets/navy.webp" data-caption="Busana biru tua dengan riasan klasik untuk acara pesta." aria-label="Perbesar foto: busana biru tua dengan riasan klasik">
+          <span class="work__img">
+            <img src="assets/navy.webp" width="828" height="1472" loading="lazy" decoding="async" alt="Klien dengan gaun biru tua berkilau dan riasan klasik, tersenyum menghadap kamera">
+            <span class="work__tag" aria-hidden="true">Pesta</span>
+          </span>
+          <span class="work__cap"><span class="work__no" aria-hidden="true">06</span><span class="work__text"><strong>Biru tua</strong><span class="work__desc">Riasan klasik untuk acara pesta, lembut di mata dan bibir.</span></span></span>
+        </button>
+
+        <button class="work" type="button" data-full="assets/kebaya-champagne.webp" data-caption="Kebaya champagne dengan riasan lembut yang menonjolkan kesegaran wajah." aria-label="Perbesar foto: kebaya champagne dengan riasan lembut">
+          <span class="work__img">
+            <img src="assets/kebaya-champagne.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Klien mengenakan kebaya champagne dengan riasan lembut dan rambut disanggul">
+            <span class="work__tag" aria-hidden="true">Kebaya</span>
+          </span>
+          <span class="work__cap"><span class="work__no" aria-hidden="true">07</span><span class="work__text"><strong>Champagne</strong><span class="work__desc">Riasan lembut yang membiarkan wajah tampak segar.</span></span></span>
+        </button>
+
+        <button class="work" type="button" data-full="assets/kebaya-bunga.webp" data-caption="Kebaya bunga dengan riasan matang dan rambut disanggul." aria-label="Perbesar foto: kebaya bunga dengan riasan matang dan sanggul">
+          <span class="work__img">
+            <img src="assets/kebaya-bunga.webp" width="640" height="1136" loading="lazy" decoding="async" alt="Klien dewasa mengenakan kebaya bunga dengan riasan matang dan rambut disanggul rapi">
+            <span class="work__tag" aria-hidden="true">Kebaya</span>
+          </span>
+          <span class="work__cap"><span class="work__no" aria-hidden="true">08</span><span class="work__text"><strong>Kebaya bunga</strong><span class="work__desc">Riasan matang untuk acara keluarga dan undangan.</span></span></span>
+        </button>
+      </div>
+
+      <div class="portofolio__foot">
+        <p>Foto lain dan kabar terbaru bisa dilihat langsung di Instagram.</p>
+        <a href="https://www.instagram.com/fransiscarezky_mua/" target="_blank" rel="noopener">Buka @fransiscarezky_mua</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="facelift" id="facelift" aria-labelledby="facelift-title">
+    <div class="wrap facelift__grid">
+      <div class="facelift__media">
+        <button class="feature" type="button" data-full="assets/facelift.webp" data-caption="Facelift mature makeup: tampilan sebelum dan sesudah dari arsip Instagram @fransiscarezky_mua." aria-label="Perbesar foto: sebelum dan sesudah facelift mature makeup">
+          <img src="assets/facelift.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="Perbandingan sebelum dan sesudah facelift makeup pada klien mature: tampilan tanpa makeup di kiri dan tampilan sesudah makeup di kanan">
+          <span class="feature__tag" aria-hidden="true">Sebelum / sesudah</span>
+        </button>
+        <p class="facelift__cap">Facelift mature makeup, arsip Instagram @fransiscarezky_mua.</p>
+      </div>
+      <div class="facelift__copy">
+        <p class="eyebrow eyebrow--light">02 · Facelift Makeup</p>
+        <h2 id="facelift-title">Efek wajah terangkat, <em>dengan sentuhan lembut.</em></h2>
+        <p class="facelift__lead">Facelift makeup adalah pendekatan riasan yang memanfaatkan kontur, pencahayaan, dan penempatan warna untuk memberi kesan wajah lebih terangkat. Hasilnya diarahkan tetap natural dan sesuai karakter wajah.</p>
+        <p>Dari bio dan unggahan publiknya, Fransisca menonjolkan facelift makeup sebagai layanan utama, dengan beberapa unggahan khusus untuk klien mature.</p>
+        <div class="treatment">
+          <div>
+            <h3>Facelift makeup</h3>
+            <p>Untuk momen yang ingin tampil lebih fresh: wisuda, pesta, engagement, pre-wedding, sampai pengantin.</p>
+          </div>
+          <div>
+            <h3>Non facelift</h3>
+            <p>Pilihan untuk klien mature yang ingin riasan lebih ringan, tetap rapi dan bercahaya.</p>
+          </div>
+        </div>
+        <p class="fineprint">Hasil riasan tiap orang bisa berbeda, tergantung bentuk wajah, kondisi kulit, dan acara. Diskusikan kebutuhanmu sebelum hari-H.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="layanan" id="layanan" aria-labelledby="layanan-title">
+    <div class="wrap layanan__grid">
+      <div class="layanan__intro">
+        <p class="eyebrow">03 · Layanan &amp; Momen</p>
+        <h2 class="sect-title" id="layanan-title">Dari wisuda sampai <em>hari pernikahan.</em></h2>
+        <p class="layanan__lead">Momen di bawah ini disebutkan di unggahan publik Fransisca. Detail layanan, harga, dan ketersediaan tanggal bisa ditanyakan langsung lewat WhatsApp atau email.</p>
+        <div class="hairdo">
+          <h3>Butuh hairdo?</h3>
+          <p>Penataan rambut untuk melengkapi riasan punya portofolio sendiri di @fr.hairstylist.</p>
+          <a href="https://www.instagram.com/fr.hairstylist/" target="_blank" rel="noopener">Lihat @fr.hairstylist</a>
+        </div>
+      </div>
+      <div>
+        <ol class="moments">
+          <li><span class="no" aria-hidden="true">01</span><div><h3>Wisuda</h3><p>Riasan untuk hari kelulusan, bisa dipadukan dengan hairdo dan busana yang sudah kamu pilih.</p></div></li>
+          <li><span class="no" aria-hidden="true">02</span><div><h3>Pesta</h3><p>Riasan pesta yang dibuat menyatu dengan busana dan suasana acara.</p></div></li>
+          <li><span class="no" aria-hidden="true">03</span><div><h3>Prewedding</h3><p>Riasan untuk sesi foto sebelum hari pernikahan, disesuaikan dengan konsep busana dan lokasi.</p></div></li>
+          <li><span class="no" aria-hidden="true">04</span><div><h3>Engagement</h3><p>Riasan untuk acara pertunangan, termasuk momen bersama keluarga.</p></div></li>
+          <li><span class="no" aria-hidden="true">05</span><div><h3>Pengantin &amp; keluarga</h3><p>Makeup pengantin, ibu, saudara, dan keluarga sesuai kebutuhan acara.</p></div></li>
+          <li><span class="no" aria-hidden="true">06</span><div><h3>Momen lain</h3><p>Ceritakan rencanamu kalau acaranya di luar daftar, misalnya photoshoot atau acara kantor.</p></div></li>
+        </ol>
+        <div class="pricenote">
+          <p><strong>Harga tidak dicantumkan di demo ini.</strong> Untuk pricelist, hubungi lewat salah satu kanal berikut.</p>
+          <div class="pricelinks">
+            <a href="https://wa.me/6285640577777" target="_blank" rel="noopener">WhatsApp +62 856-4057-7777</a>
+            <a href="mailto:fransiscarezky.mua@gmail.com">fransiscarezky.mua@gmail.com</a>
+          </div>
+          <p class="pricenote__fine">Chat WhatsApp saja, tidak menerima telepon. Sesuai catatan di unggahan Instagram-nya, pertanyaan seputar pricelist tidak dilayani lewat DM.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="kontak" id="kontak" aria-labelledby="kontak-title">
+    <div class="wrap kontak__grid">
+      <div>
+        <p class="eyebrow eyebrow--light">04 · Kontak</p>
+        <h2 id="kontak-title">Punya tanggal dan acara? <em>Mari tanya jadwal.</em></h2>
+        <p class="kontak__lead">Nomor WhatsApp, email, dan akun Instagram di bawah diambil dari bio dan unggahan publik Fransisca. Untuk pricelist dan ketersediaan tanggal, hubungi lewat WhatsApp atau email.</p>
+        <dl class="contact-list">
+          <div><dt>WhatsApp</dt><dd><a href="https://wa.me/6285640577777" target="_blank" rel="noopener">+62 856-4057-7777</a><small>Chat saja, tidak menerima telepon.</small></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:fransiscarezky.mua@gmail.com">fransiscarezky.mua@gmail.com</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/fransiscarezky_mua/" target="_blank" rel="noopener">@fransiscarezky_mua</a><small>Tidak melayani tanya pricelist lewat DM.</small></dd></div>
+          <div><dt>Hairdo</dt><dd><a href="https://www.instagram.com/fr.hairstylist/" target="_blank" rel="noopener">@fr.hairstylist</a></dd></div>
+          <div><dt>Lokasi</dt><dd>Semarang, Jawa Tengah<small>Alamat studio belum tercantum di sumber publik, tanyakan saat menghubungi.</small></dd></div>
+          <div><dt>Jadwal</dt><dd>Available Desember 2026</dd></div>
+        </dl>
+      </div>
+
+      <form class="form" id="inquiry" novalidate>
+        <span class="form__eyebrow">Draf pesan</span>
+        <h3>Susun pesan singkat</h3>
+        <p class="form__sub">Isi nama dan acaramu, lalu halaman ini menyiapkan draf pesan untuk WhatsApp atau email. Tidak ada data yang dikirim atau disimpan dari halaman demo ini.</p>
+        <div class="field">
+          <label for="f-name">Nama</label>
+          <input id="f-name" name="nama" type="text" autocomplete="name" placeholder="Nama kamu" required>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-event">Jenis acara</label>
+            <select id="f-event" name="acara" required>
+              <option value="" selected disabled>Pilih acara</option>
+              <option>Wisuda</option>
+              <option>Pesta</option>
+              <option>Pre-wedding</option>
+              <option>Engagement</option>
+              <option>Pengantin</option>
+              <option>Lainnya</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-date">Tanggal acara (opsional)</label>
+            <input id="f-date" name="tanggal" type="date">
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-note">Catatan (opsional)</label>
+          <textarea id="f-note" name="catatan" placeholder="Contoh: busana kebaya, minta hairdo, atau referensi riasan."></textarea>
+        </div>
+        <div class="form__actions">
+          <button class="btn btn--wine" type="submit">Buka WhatsApp</button>
+          <button class="btn btn--line" type="button" id="email-btn">Buka email</button>
+        </div>
+        <p class="form__help">Tombol di atas hanya membuka WhatsApp atau aplikasi email dengan pesan yang sudah terisi. Kamu tetap yang menekan tombol kirim.</p>
+        <div class="status" id="form-status" role="status" aria-live="polite" hidden>
+          <p id="status-text"></p>
+          <div class="status__actions">
+            <a class="linkbtn" id="status-wa" href="https://wa.me/6285640577777" target="_blank" rel="noopener">Buka ulang WhatsApp</a>
+            <a class="linkbtn" id="status-mail" href="mailto:fransiscarezky.mua@gmail.com">Buka ulang email</a>
+          </div>
+        </div>
+        <noscript><p class="form__help">JavaScript sedang nonaktif. Silakan hubungi langsung lewat <a class="inline-link" href="https://wa.me/6285640577777">WhatsApp</a> atau <a class="inline-link" href="mailto:fransiscarezky.mua@gmail.com">email</a>.</p></noscript>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <a class="foot-brand" href="#main" aria-label="Fransisca Rezky MUA, kembali ke atas">
+        <span class="brand__mark" aria-hidden="true">FR</span>
+        <strong>Fransisca Rezky</strong><em>Makeup Artist</em>
+      </a>
+      <nav class="foot-nav" aria-label="Navigasi footer">
+        <a href="#portofolio">Portofolio</a>
+        <a href="#facelift">Facelift</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#kontak">Kontak</a>
+        <a href="https://www.instagram.com/fransiscarezky_mua/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+    </div>
+    <p class="foot__disclaimer">Demo konsep, bukan situs resmi Fransisca Rezky MUA.</p>
+    <div class="foot__legal">
+      <p>Halaman ini dibuat oleh Kresna Studio sebagai contoh konsep website. Nama, bio, caption, nomor WhatsApp, email, dan foto diambil dari profil serta arsip Instagram publik @fransiscarezky_mua pada 27 Desember 2026.</p>
+      <p>Harga, paket, alamat studio, dan testimoni tidak dicantumkan karena tidak tersedia di sumber publik yang dibaca. Form kontak di halaman ini hanya menyiapkan draf pesan di perangkatmu dan tidak mengirim data ke mana pun.</p>
+    </div>
+    <p class="foot__copy">&copy; 2026 Kresna Studio · Demo konsep</p>
+  </div>
+</footer>
+
+<dialog class="mobile-menu" id="mobile-menu" aria-label="Menu utama">
+  <div class="mm-top">
+    <span class="mm-brand"><span class="brand__mark" aria-hidden="true">FR</span>Fransisca Rezky</span>
+    <button class="mm-close" type="button" data-close-menu>Tutup</button>
+  </div>
+  <nav class="mm-nav" aria-label="Navigasi mobile">
+    <a href="#portofolio"><span>01</span>Portofolio</a>
+    <a href="#facelift"><span>02</span>Facelift</a>
+    <a href="#layanan"><span>03</span>Layanan</a>
+    <a href="#kontak"><span>04</span>Kontak</a>
+  </nav>
+  <div class="mm-foot">
+    <p>Makeup artist di Semarang. Available Desember 2026.</p>
+    <a href="https://wa.me/6285640577777" target="_blank" rel="noopener">WhatsApp +62 856-4057-7777</a><br>
+    <a href="mailto:fransiscarezky.mua@gmail.com">fransiscarezky.mua@gmail.com</a>
+  </div>
+</dialog>
+
+<dialog class="lightbox" id="lightbox" aria-label="Foto dari arsip Instagram Fransisca Rezky MUA">
+  <div class="lb__inner">
+    <div class="lb__bar">
+      <span class="lb__title">Arsip Instagram</span>
+      <button class="lb__close" type="button" id="lb-close">Tutup</button>
+    </div>
+    <figure class="lb__figure">
+      <img id="lb-img" alt="">
+      <figcaption class="lb__cap" id="lb-cap"></figcaption>
+    </figure>
+    <div class="lb__nav">
+      <button class="lb__btn" type="button" id="lb-prev" aria-label="Foto sebelumnya">Sebelumnya</button>
+      <span class="lb__count" id="lb-count" aria-hidden="true"></span>
+      <button class="lb__btn" type="button" id="lb-next" aria-label="Foto berikutnya">Berikutnya</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var doc=document;
+
+  /* mobile menu */
+  var menu=doc.getElementById('mobile-menu'),openBtn=doc.getElementById('menu-open');
+  function lock(on){ doc.documentElement.classList.toggle('lb-open',on); }
+  function closeMenu(){ if(menu.open){ menu.close(); } }
+  openBtn.addEventListener('click',function(){
+    if(menu.showModal){ menu.showModal(); } else { menu.setAttribute('open',''); }
+    openBtn.setAttribute('aria-expanded','true'); lock(true);
+  });
+  menu.querySelector('[data-close-menu]').addEventListener('click',closeMenu);
+  menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',closeMenu); });
+  menu.addEventListener('close',function(){ openBtn.setAttribute('aria-expanded','false'); lock(false); openBtn.focus(); });
+
+  /* lightbox */
+  var tiles=Array.prototype.slice.call(doc.querySelectorAll('[data-full]'));
+  var lb=doc.getElementById('lightbox'),lbImg=doc.getElementById('lb-img'),lbCap=doc.getElementById('lb-cap'),lbCount=doc.getElementById('lb-count');
+  var cur=0;
+  function show(i){
+    cur=(i+tiles.length)%tiles.length;
+    var t=tiles[cur],im=t.querySelector('img');
+    lbImg.src=t.getAttribute('data-full');
+    lbImg.alt=im?im.alt:'';
+    lbCap.textContent=t.getAttribute('data-caption')||'';
+    lbCount.textContent=(cur+1)+' / '+tiles.length;
+  }
+  function closeLb(){ if(lb.open){ lb.close(); } }
+  tiles.forEach(function(t,i){
+    t.addEventListener('click',function(){
+      show(i);
+      if(lb.showModal){ lb.showModal(); } else { lb.setAttribute('open',''); }
+      lock(true);
+    });
+  });
+  doc.getElementById('lb-close').addEventListener('click',closeLb);
+  doc.getElementById('lb-prev').addEventListener('click',function(){ show(cur-1); });
+  doc.getElementById('lb-next').addEventListener('click',function(){ show(cur+1); });
+  lb.addEventListener('click',function(e){ if(e.target===lb){ closeLb(); } });
+  lb.addEventListener('keydown',function(e){
+    if(e.key==='ArrowLeft'){ e.preventDefault(); show(cur-1); }
+    else if(e.key==='ArrowRight'){ e.preventDefault(); show(cur+1); }
+  });
+  lb.addEventListener('close',function(){ lock(false); lbImg.removeAttribute('src'); });
+
+  /* pesan singkat */
+  var form=doc.getElementById('inquiry'),status=doc.getElementById('form-status'),statusText=doc.getElementById('status-text');
+  var statusWa=doc.getElementById('status-wa'),statusMail=doc.getElementById('status-mail');
+  var WA='https://wa.me/6285640577777', MAIL='fransiscarezky.mua@gmail.com';
+  var lastWa=WA,lastMail='mailto:'+MAIL;
+  function build(){
+    var name=doc.getElementById('f-name').value.trim();
+    var eventVal=doc.getElementById('f-event').value;
+    var dateVal=doc.getElementById('f-date').value;
+    var note=doc.getElementById('f-note').value.trim();
+    if(!name||!eventVal){ form.reportValidity(); return null; }
+    var dateText='';
+    if(dateVal){
+      var d=new Date(dateVal+'T00:00:00');
+      if(!isNaN(d.getTime())){
+        try{ dateText=new Intl.DateTimeFormat('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(d); }
+        catch(err){ dateText=dateVal; }
+      }
+    }
+    var msg='Halo Fransisca, saya '+name+'. Saya mau tanya jadwal makeup untuk acara '+eventVal+(dateText?', rencananya '+dateText:'')+'.'+(note?' Catatan: '+note+'.':'')+' Terima kasih.';
+    var subject='Tanya jadwal makeup: '+name+' ('+eventVal+')';
+    return {msg:msg,subject:subject,event:eventVal};
+  }
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var data=build(); if(!data){ return; }
+    lastWa=WA+'?text='+encodeURIComponent(data.msg);
+    lastMail='mailto:'+MAIL+'?subject='+encodeURIComponent(data.subject)+'&body='+encodeURIComponent(data.msg);
+    statusWa.href=lastWa; statusMail.href=lastMail;
+    statusText.textContent='Draf pesan WhatsApp sudah disiapkan. Kalau WhatsApp tidak terbuka otomatis, gunakan tautan di bawah ini.';
+    status.hidden=false;
+    window.open(lastWa,'_blank','noopener');
+  });
+  doc.getElementById('email-btn').addEventListener('click',function(){
+    var data=build(); if(!data){ return; }
+    lastWa=WA+'?text='+encodeURIComponent(data.msg);
+    lastMail='mailto:'+MAIL+'?subject='+encodeURIComponent(data.subject)+'&body='+encodeURIComponent(data.msg);
+    statusWa.href=lastWa; statusMail.href=lastMail;
+    statusText.textContent='Draf email sudah disiapkan. Kalau aplikasi emailmu tidak terbuka otomatis, gunakan tautan di bawah ini.';
+    status.hidden=false;
+    window.location.href=lastMail;
+  });
+})();
+</script>
+</body>
+</html>
